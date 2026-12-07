@@ -6,6 +6,8 @@ categories:
   - git
   - cicd
   - pipelines
+  - gitlab-ci
+  - terraform
 tags:
   - git-flow
   - automation

@@ -1,0 +1,37 @@
+<section class="stack-strip fade-in" aria-labelledby="stack-title">
+  <h2 id="stack-title">Stack &amp; Expertise</h2>
+  <ul class="stack-cards">
+    {% for item in site.data.stack %}{% if item.tier == "core" %}
+    {% assign count = 0 %}
+    {% if item.category %}{% assign count = site.categories[item.category] | size %}{% endif %}
+    <li>
+      {% if count > 0 %}
+      <a class="stack-card stack-card--link" href="{{ '/categories/' | relative_url }}#{{ item.category | slugify }}">
+        <span class="stack-card__name">{{ item.name }}</span>
+        <span class="stack-card__desc">{{ item.desc }}</span>
+        <span class="stack-card__count">{{ count }} article{% if count != 1 %}s{% endif %} <span aria-hidden="true">→</span></span>
+      </a>
+      {% else %}
+      <div class="stack-card">
+        <span class="stack-card__name">{{ item.name }}</span>
+        <span class="stack-card__desc">{{ item.desc }}</span>
+      </div>
+      {% endif %}
+    </li>
+    {% endif %}{% endfor %}
+  </ul>
+  <p class="stack-strip__label">Also working with</p>
+  <ul class="stack-chips">
+    {% for item in site.data.stack %}{% if item.tier == "support" %}
+    {% assign count = 0 %}
+    {% if item.category %}{% assign count = site.categories[item.category] | size %}{% endif %}
+    <li>
+      {% if count > 0 %}
+      <a class="stack-chip stack-chip--link" href="{{ '/categories/' | relative_url }}#{{ item.category | slugify }}">{{ item.name }}</a>
+      {% else %}
+      <span class="stack-chip">{{ item.name }}</span>
+      {% endif %}
+    </li>
+    {% endif %}{% endfor %}
+  </ul>
+</section>

@@ -38,6 +38,8 @@ feature_row:
 
 {% include feature_row %}
 
+{% include stack-strip.html %}
+
 ## Latest Posts
 
 <div class="latest-posts">

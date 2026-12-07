@@ -1,0 +1,39 @@
+- name: Kubernetes
+  desc: Platform engineering, operators and GitOps delivery.
+  tier: core
+  category: kubernetes
+- name: Go
+  desc: Operators, controllers and observability tooling.
+  tier: core
+  category: golang
+- name: Python
+  desc: Automation, FastAPI backends and desktop apps.
+  tier: core
+  category: python
+- name: MLOps
+  desc: Kubeflow, ClearML and KServe on Kubernetes.
+  tier: core
+  category: mlops
+- name: GitOps
+  desc: Argo CD-based delivery and environment management.
+  tier: core
+- name: Cloud & IaC
+  desc: "Strongest: GCP and Terraform. Professional: AWS. Limited: Azure."
+  tier: core
+  category: terraform
+- name: Flutter
+  tier: support
+  category: flutter
+- name: Docker
+  tier: support
+- name: Helm
+  tier: support
+- name: GitLab CI
+  tier: support
+  category: gitlab-ci
+- name: GitHub Actions
+  tier: support
+- name: Prometheus & Grafana
+  tier: support
+- name: Git
+  tier: support
