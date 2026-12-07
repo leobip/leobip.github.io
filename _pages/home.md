@@ -2,14 +2,8 @@
 layout: splash
 permalink: /
 hidden: true
-title: "Build · Automate · Deliver"
-header:
-  overlay_color: "#1a1d23"
-  overlay_image: /assets/images/llp-banner.png
-  overlay_filter: 0.45
-excerpt: >
-  Designing and automating cloud-native infrastructure — Kubernetes, Golang, Python, and CI/CD pipelines.<br />
-  <small>Cloud & DevOps Engineer · Madrid, Spain</small>
+title: "Senior Platform Engineer — AI & MLOps Infrastructure"
+excerpt: "Building Kubernetes platforms, automation and infrastructure for AI/ML workloads."
 feature_row:
   - image_path: /assets/images/engineering-career.jpg
     alt: "Career Journey"
@@ -33,6 +27,8 @@ feature_row:
     btn_class: "btn--primary"
     btn_label: "Explore the project →"
 ---
+
+{% include hero.html %}
 
 {% include ephemeris-card.html %}
 

@@ -9,7 +9,7 @@
       <a class="stack-card stack-card--link" href="{{ '/categories/' | relative_url }}#{{ item.category | slugify }}">
         <span class="stack-card__name">{{ item.name }}</span>
         <span class="stack-card__desc">{{ item.desc }}</span>
-        <span class="stack-card__count">{{ count }} article{% if count != 1 %}s{% endif %} <span aria-hidden="true">→</span></span>
+        <span class="stack-card__count">{{ count }} article{% if count != 1 %}s{% endif %}{% if item.note %} · {{ item.note }}{% endif %} <span aria-hidden="true">→</span></span>
       </a>
       {% else %}
       <div class="stack-card">

@@ -2,6 +2,7 @@
 layout: single
 classes: wide
 title: "When Your Pipeline Becomes the Platform"
+excerpt: "A GitLab CI framework that combines OIDC federation, Terraform and reusable components into a platform."
 categories:
   - git
   - cicd

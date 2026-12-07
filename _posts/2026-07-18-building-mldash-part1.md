@@ -2,6 +2,7 @@
 layout: single
 classes: wide
 title: "MLDash: building an observability dashboard for Kubeflow notebooks"
+excerpt: "A read-only Go dashboard showing who is using which GPU, and how much CPU and memory, across Kubeflow notebooks."
 categories:
   - golang
   - kubernetes

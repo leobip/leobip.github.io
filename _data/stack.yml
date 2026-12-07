@@ -1,5 +1,5 @@
 - name: Kubernetes
-  desc: Platform engineering, operators and GitOps delivery.
+  desc: Platform engineering, operators and cluster tooling.
   tier: core
   category: kubernetes
 - name: Go
@@ -19,6 +19,7 @@
   tier: core
 - name: Cloud & IaC
   desc: "Strongest: GCP and Terraform. Professional: AWS. Limited: Azure."
+  note: Terraform in CI/CD
   tier: core
   category: terraform
 - name: Flutter
