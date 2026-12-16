@@ -1,7 +1,7 @@
 {
-  "event": "Intel introduced the 8086 microprocessor, establishing the x86 architecture that would dominate personal computing for decades",
-  "historical_year": 1978,
+  "event": "Intel shipped the first commercially available microprocessor, the 4004, to Busicom on December 16, 1971.",
+  "historical_year": 1971,
   "historical_month": 12,
-  "historical_day": 14,
-  "display_date": "2026-12-14"
+  "historical_day": 16,
+  "display_date": "2026-12-16"
 }
