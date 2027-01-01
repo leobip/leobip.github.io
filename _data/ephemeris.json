@@ -1,7 +1,7 @@
 {
-  "event": "Microsoft released the first version of Microsoft Word for MS-DOS, marking the debut of the now‑ubiquitous word‑processing software.",
-  "historical_year": 1983,
-  "historical_month": 12,
-  "historical_day": 31,
-  "display_date": "2026-12-31"
+  "event": "The Unix epoch began, marking 00:00:00 Coordinated Universal Time on January 1, 1970, which is used as the base time reference for Unix and many computer systems.",
+  "historical_year": 1970,
+  "historical_month": 1,
+  "historical_day": 1,
+  "display_date": "2027-01-01"
 }
